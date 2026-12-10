@@ -2,7 +2,7 @@ python-dotenv
 langchain==0.3.30
 langchain-core==0.3.86
 langchain-community==0.3.27
-langchain-text-splitters==0.3.9
+langchain-text-splitters==0.3.11
 langsmith==0.1.147
 chromadb==0.5.3
 gradio==5.49.1
