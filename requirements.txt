@@ -5,5 +5,5 @@ langchain-community==0.3.27
 langchain-text-splitters==0.3.11
 langsmith==0.1.147
 chromadb==0.6.3
-gradio==5.49.1
+gradio==5.50.0
 pypdf==6.21.4
